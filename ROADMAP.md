@@ -4,7 +4,7 @@ This is what frontend-inspo-mcp plans to do, and deliberately not do, between Oc
 
 ## We intend to
 
-**Keep every source working.** Third-party sites change their markup and APIs without notice; four sources broke that way in 2026. The live smoke test runs every night, outside CI, and keeps one issue labelled `smoke-failure` open while any source fails (the next passing run closes it). A broken source is treated as a bug with a regression test.
+**Keep every source working.** Third-party sites change their markup and APIs without notice; four sources broke that way in 2026. The live smoke test runs every night, outside CI, and keeps one issue labelled `smoke-failure` open while any source fails HARD (the next passing run closes it). A broken source is treated as a bug with a regression test.
 
 **Add sources carefully.** New design-system and component sources are added as small adapters (see [CONTRIBUTING.md](CONTRIBUTING.md#adding-a-source)), but only when the site offers a public API or public pages that its `robots.txt` allows, and its content may be reused as reference material.
 

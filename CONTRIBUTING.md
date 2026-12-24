@@ -42,9 +42,9 @@ The unit tests live in `tests/*.test.mjs` and use Node's built-in test runner (`
 `npm run smoke` hits real websites. It prints a per-source PASS/FAIL table and classifies failures:
 
 - **HARD** (0 results, missing code, HTTP 4xx, changed page format): a parser or contract is broken. Fix the adapter; do not loosen the assertion.
-- **TRANSIENT** (rate limit, network error): retried automatically. Set `GITHUB_TOKEN` to avoid GitHub's 60 requests/hour limit for the GitHub-backed sources.
+- **TRANSIENT** (rate limit, network error): retried automatically, then reported in the table without failing the run. Set `GITHUB_TOKEN` to avoid GitHub's 60 requests/hour limit for the GitHub-backed sources.
 
-CI does not run it, so a site being down cannot fail a pull request. The [nightly smoke workflow](.github/workflows/smoke.yml) runs it every day, and on demand from the Actions tab: a failing run opens, or comments on, one issue labelled `smoke-failure` with the summary table, and the next passing run closes it. Before a PR, run `npm run smoke -- <id> <id>` for the sources it touches.
+CI does not run it, so a site being down cannot fail a pull request. The [nightly smoke workflow](.github/workflows/smoke.yml) runs it every day, and on demand from the Actions tab: a run with a HARD failure opens, or comments on, one issue labelled `smoke-failure` with the summary table, and the next passing run closes it. Before a PR, run `npm run smoke -- <id> <id>` for the sources it touches.
 
 ## Adding a source
 
