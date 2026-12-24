@@ -1,0 +1,34 @@
+name: Suggest a new source
+description: Propose a component library, icon set or design resource for the server to read
+title: "Add source: "
+labels: ["new source"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Website and repository
+      placeholder: https://example.com and https://github.com/org/repo
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: Licence
+      description: The content must be reusable as reference material. Link the licence file.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What does it give agents that existing sources do not?
+      description: Check the Sources tables in the README first.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: Its pages or API are public, and robots.txt allows reading them
+          required: true
+        - label: I would like to build this adapter myself
