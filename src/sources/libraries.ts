@@ -373,19 +373,19 @@ export const librarySources: SourceAdapter[] = [
     id: "playcanvas",
     label: "PlayCanvas",
     description:
-      "PlayCanvas — the engine's ~260 official examples, runnable ES-module scripts for WebGL2/WebGPU with their GLSL and WGSL shaders: Gaussian splatting, camera-frame post-processing (ambient occlusion, depth of field, TAA, HDR, lens flare, volumetric fog), materials (clear coat, anisotropy, refraction, parallax), custom shaders (burn, toon, hatch, wobble), lights and shadows, render targets, compute, physics, XR and in-world UI. Real source from the playcanvas/engine repo.",
+      "PlayCanvas — the engine's ~285 official examples, runnable ES-module scripts for WebGL2/WebGPU with their GLSL and WGSL shaders: Gaussian splatting, camera-frame post-processing (ambient occlusion, depth of field, TAA, HDR, lens flare, volumetric fog), materials (clear coat, anisotropy, refraction, parallax), custom shaders (burn, toon, hatch, wobble), lights and shadows, render targets, compute, physics, XR and in-world UI. Real source from the playcanvas/engine repo.",
     homepage: "https://playcanvas.github.io/",
     repo: "playcanvas/engine",
     fallbackRef: "main",
     license: "MIT",
-    // Each example's script, helper modules and shaders; not its controls panel (.controls.jsx),
-    // the hidden engine tests, the legacy splat demo, or the WGSL twins of .vert/.frag shaders
-    // (*.wgsl.vert, *-wgsl.frag), which the extension would tag glsl.
+    // Each example's script, helper modules and shaders; not its controls panel (controls.jsx),
+    // the hidden engine tests, or the WGSL twins of .vert/.frag shaders (*.wgsl.vert,
+    // *-wgsl.frag), which the extension would tag glsl.
     include:
-      /^\/examples\/src\/examples\/(?!test\/|gaussian-splatting-legacy\/)[^/]+\/[^/]+(?:\.mjs|(?<!wgsl)\.(?:vert|frag)|\.wgsl)$/,
-    categoryIndex: 3, // /examples/src/examples/<category>/<file>
+      /^\/examples\/src\/examples\/(?!test\/)[^/]+\/[^/]+\/[^/]+(?:\.mjs|(?<!wgsl)\.(?:vert|frag)|\.wgsl)$/,
+    categoryIndex: 3, // /examples/src/examples/<category>/<example>/<file>
     stack: ["3d", "javascript"],
-    idFormat: pathId("/examples/src/examples/shaders/shader-burn.example.mjs"),
+    idFormat: pathId("/examples/src/examples/shaders/shader-burn/example.mjs"),
   }),
   // ponytail: jsDelivr's file listing of shuding/cobe lags the repo (it still shows the pre-2.0
   // layout), so while the GitHub API is rate limited this source lists only stale copies of two

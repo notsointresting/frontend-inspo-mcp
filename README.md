@@ -187,7 +187,7 @@ in its `sources` argument. Call `list_sources` for the live list with each sourc
 | **[ThreeUI](https://threeui.com/browse)** · _heavy_ | Community Three.js/WebGL components & landing pages | ✅ |
 | **[img2threejs](https://github.com/img2threejs/img2threejs)** | Image → three.js/GLB scene pipeline (Python) | ✅ |
 | **[Babylon.js](https://www.babylonjs.com/)** · _heavy_ | Engine shader library (GLSL + WGSL) + materials, procedural textures, post-processes | ✅ |
-| **[PlayCanvas](https://playcanvas.github.io/)** | ~260 runnable engine examples with their shaders | ✅ |
+| **[PlayCanvas](https://playcanvas.github.io/)** | ~285 runnable engine examples with their shaders | ✅ |
 | **[Shaders](https://shaders.com/)** | 200 WebGPU effect components (props + GPU code) + agent skill | ✅ |
 | **[COBE](https://cobe.vercel.app/)** | ~5 KB WebGL globe: library, shaders, React demos | ✅ |
 

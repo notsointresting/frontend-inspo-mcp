@@ -10,8 +10,8 @@
 //               HTTP 400/404, unexpected payload...). Never retried.
 //   TRANSIENT - rate limit (403/429), gateway errors, or network errors. The
 //               whole source is retried up to MAX_RETRIES times with backoff.
-// Exit code is non-zero if any source still fails after that. A per-source
-// PASS/FAIL table is always printed last.
+// Exit code is non-zero only if a source fails HARD. TRANSIENT failures (often a site
+// blocking CI's IP range) stay visible in the per-source table, always printed last.
 
 import { isTransient } from "./lib/fetch.js";
 import type { ResourceSummary, SearchArgs, SourceAdapter } from "./lib/types.js";
@@ -173,7 +173,7 @@ async function run() {
     if (!only.length || only.includes(a.id)) await checkSource(a);
   }
   printSummary();
-  process.exit(results.every((r) => r.ok) ? 0 : 1);
+  process.exit(results.some((r) => r.kind === "HARD") ? 1 : 0);
 }
 
 run();
