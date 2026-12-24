@@ -1,0 +1,30 @@
+name: Bug or broken source
+description: A tool call fails, or a source returns nothing or wrong results
+labels: ["bug"]
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Source id
+      description: As shown by list_sources, or "none" if it is not about one source
+    validations:
+      required: true
+  - type: textarea
+    id: call
+    attributes:
+      label: Tool call
+      description: The tool name and arguments you used
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what you expected
+      description: Paste the full error
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Client, server version, Node version and OS
+      placeholder: Cursor, frontend-inspo-mcp 0.3.0, Node 24, Windows 11

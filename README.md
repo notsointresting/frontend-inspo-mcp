@@ -439,7 +439,9 @@ How the pieces fit together is described in [ARCHITECTURE.md](ARCHITECTURE.md).
 ## 🤝 Contributing
 
 New sources are welcome — most fit in one small adapter file implementing the
-`SourceAdapter` contract in `src/lib/types.ts`. Open a PR.
+`SourceAdapter` contract in `src/lib/types.ts`. First time here? Comment on a
+[good first issue](https://github.com/notsointresting/frontend-inspo-mcp/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+no%3Aassignee)
+and it is yours for five days.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the step-by-step guide, code standards, and the checks a PR must pass.
 

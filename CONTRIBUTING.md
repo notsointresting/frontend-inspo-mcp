@@ -9,6 +9,16 @@ Thanks for helping! This project is a small MCP server; most contributions are e
 - **Conduct:** everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
 - **Security problems:** do not open a public issue. Follow [SECURITY.md](SECURITY.md).
 
+## Your first contribution
+
+1. Pick an open [`good first issue`](https://github.com/notsointresting/frontend-inspo-mcp/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+no%3Aassignee) and comment that you want it. Wait until it is assigned to you, so two people do not build the same thing.
+2. Open a pull request within 5 days. A draft is fine. If life gets in the way, say so; otherwise the issue goes back in the pool.
+3. Take one `good first issue`, then leave the rest for other newcomers. After that, pick anything else that is open, or propose your own.
+
+AI tools are welcome, but you are the author: run the code, understand it, and be ready to explain it in review. Pull requests that are generated in bulk, only reformat code, or split one change into several to raise a count are closed.
+
+New here and stuck? Ask in the issue. Questions are welcome.
+
 ## Set up
 
 Requires Node 22 or newer. CI tests Node 22, 24 and 26 on Linux, and Node 24 on Windows.
@@ -58,7 +68,7 @@ CI does not run it, so a site being down cannot fail a pull request. The [nightl
    Record the content's license in each result's `license` (the factories take a `license` option), and return only ids that pass `idSchema` in `src/lib/validate.ts`.
 4. **Add offline tests** in `tests/<name>.test.mjs`: small samples captured from the live site, served with `mockFetch` from `tests/helpers.mjs`, covering `search`, `getResource` and the error cases. `tests/sources.test.mjs` checks the metadata contract of every registered source.
 5. **Check it live.** The smoke test covers every registered source automatically: run `npm run build`, then `npm run smoke -- <id>`. Add an entry to `HINTS` in `src/smoke.ts` only if the default check (search, then get the first result, then non-empty code) does not fit the source.
-6. **Add a row** to the Sources table in the README.
+6. **Write the README row** in your pull request description. The maintainer adds it to the Sources table and updates the source counts when merging, so that open pull requests do not conflict with each other.
 
 ## Code standards
 
