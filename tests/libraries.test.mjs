@@ -132,6 +132,24 @@ const GITHUB = {
       "/demo/src/App.jsx",
     ],
   },
+  bootstrapicons: {
+    repo: "twbs/icons",
+    ref: "main",
+    license: "MIT",
+    stack: ["icons"],
+    hits: [
+      ["/icons/zoom-out.svg", "icons", "svg"],
+      ["/icons/bootstrap.svg", "icons", "svg"],
+      ["/icons/github.svg", "icons", "svg"],
+      ["/icons/1-circle.svg", "icons", "svg"],
+    ],
+    noise: [
+      "/docs/content/icons/bootstrap.md",
+      "/font/fonts/bootstrap-icons.woff2",
+      "/build/build-svgs.mjs",
+      "/astro/README.md",
+    ],
+  },
   pmndrsmath: {
     repo: "pmndrs/math",
     ref: "main",
