@@ -111,6 +111,20 @@ export const librarySources: SourceAdapter[] = [
     idFormat: pathId("/packages/leva/src/useControls.ts"),
   }),
   makeGithubSrcAdapter({
+    id: "bootstrapicons",
+    label: "Bootstrap Icons",
+    description:
+      "Bootstrap Icons — 2,000+ plain SVG icons for UI and docs (arrows, alerts, forms, media, social, status badges), each a single self-contained file. Real source from the twbs/icons repo.",
+    homepage: "https://github.com/twbs/icons",
+    repo: "twbs/icons",
+    fallbackRef: "main",
+    license: "MIT",
+    include: /^\/icons\/[^/]+\.svg$/,
+    categoryIndex: 0, // the /icons folder
+    stack: ["icons"],
+    idFormat: pathId("/icons/zoom-out.svg"),
+  }),
+  makeGithubSrcAdapter({
     id: "pmndrsmath",
     label: "math (pmndrs)",
     description:
